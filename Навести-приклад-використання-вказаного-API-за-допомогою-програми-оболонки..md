@@ -5,6 +5,7 @@ base_url = "https://developers.zomato.com/api/v2.1/"
 
 
 class Zomato:
+    
     def __init__(self, config):
         self.user_key = config["user_key"]
 
