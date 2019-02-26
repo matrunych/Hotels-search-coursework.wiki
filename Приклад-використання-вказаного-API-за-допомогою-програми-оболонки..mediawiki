@@ -1,17 +1,14 @@
+
 ===Приклад використання вказаного API за допомогою програми оболонки.===
+
 
 import requests
 
 import ast
 
-
-
 base_url = "https://developers.zomato.com/api/v2.1/"
 
-
-
-class Zomato:
-
+class Zomato:    
     def __init__(self, config):
         self.user_key = config["user_key"]
 
@@ -37,8 +34,8 @@ class Zomato:
             else:
                 raise ValueError('InvalidCityId')
 
-if __name__ == "__main__":
-    
+
+<nowiki>if __name__ == "__main__":</nowiki>
     config={"user_key":"91657ee651c5913aae2a61747888e59f "}
     
     info = Zomato(config)
