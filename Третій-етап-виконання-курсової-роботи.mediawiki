@@ -16,8 +16,8 @@
 
 
 ===Приклад використанням абстрактного типу даних.===
-Python модуль ADT_usage.py
+Python модуль adt_dict.py
 
 
 ===Діаграми класів для реалізації необхідної структури даних та абстрактного типу даних.===
-![](https://www.draw.io/#G1I8-fdrQF96d9y4cR1YZiNZi8AfcM6DoV)
+[[https://user-images.githubusercontent.com/47101257/56461456-28bd3200-63bc-11e9-9b06-c23d65ec1e01.png]]
